@@ -1,1 +1,1 @@
-sass -w --style=compressed ./resources/sass/:./public/css/
+sass --watch --style=compressed ./resources/sass/:./public/css/
